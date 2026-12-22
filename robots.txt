@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zhi4a.github.io/streltsy-vs-reptiloids/sitemap.xml
