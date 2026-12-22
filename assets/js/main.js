@@ -92,12 +92,22 @@
   };
   syncHeader();
 
+  var clearSpyAtTop = function () {
+    if (!spySections.length) return;
+    var firstTop = spySections[0].getBoundingClientRect().top + window.scrollY;
+    if (window.scrollY < firstTop - 160) {
+      navLinks.forEach(function (a) { a.classList.remove("is-active"); });
+    }
+  };
+  clearSpyAtTop();
+
   var scrollTicking = false;
   window.addEventListener("scroll", function () {
     if (scrollTicking) return;
     scrollTicking = true;
     window.requestAnimationFrame(function () {
       syncHeader();
+      clearSpyAtTop();
       scrollTicking = false;
     });
   }, { passive: true });
