@@ -3,7 +3,7 @@
   "use strict";
 
   var cfg = Object.assign(
-    { version: "0.8.1", googlePlayUrl: "", appStoreUrl: "" },
+    { version: "0.9.0", googlePlayUrl: "", appStoreUrl: "" },
     window.GAME_SITE || {}
   );
   var $ = function (sel, root) { return (root || document).querySelector(sel); };

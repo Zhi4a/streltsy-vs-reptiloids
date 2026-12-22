@@ -4,7 +4,7 @@
  * кнопки «Скоро в Google Play» и «Скоро в App Store» сами станут активными ссылками.
  */
 window.GAME_SITE = {
-  version: "0.8.1",
+  version: "0.9.0",
   googlePlayUrl: "",
   appStoreUrl: "",
   publicRepoUrl: "https://github.com/Zhi4a/streltsy-vs-reptiloids",

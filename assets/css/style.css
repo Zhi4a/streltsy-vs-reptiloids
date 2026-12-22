@@ -1152,6 +1152,9 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate
 .feature--tv { --accent: var(--cyan); }
 .feature--tutorial { --accent: var(--gold); }
 .feature--audio { --accent: var(--green); }
+.feature--dynamite { --accent: var(--red); }
+.feature--chronicle { --accent: var(--gold); }
+.feature--flight { --accent: var(--cyan); }
 
 .feature-icon {
   display: grid;

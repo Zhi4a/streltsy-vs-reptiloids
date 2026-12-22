@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Стрельцы против Рептилоидов — пошаговые бои 5 на 5</title>
-  <meta name="description" content="Официальная страница игры «Стрельцы против Рептилоидов»: пошаговые бои 5 на 5, 16 оружий, 8 арен, сюжет «Гром-колокол», локальная игра и игра по Wi-Fi, версия для Google TV. Скоро в Google Play.">
-  <meta name="keywords" content="Стрельцы против Рептилоидов, пошаговые бои, тактика 5 на 5, Гром-колокол, Godot, пиксель-арт, Android, Google TV, инди-игра, локальная игра, Wi-Fi">
+  <meta name="description" content="Официальная страница игры «Стрельцы против Рептилоидов»: пошаговые бои 5 на 5, 17 оружий, 8 арен, сюжет «Гром-колокол», «Летопись», локальная игра и игра по Wi-Fi, версия для Google TV. Скоро в Google Play.">
+  <meta name="keywords" content="Стрельцы против Рептилоидов, пошаговые бои, тактика 5 на 5, Гром-колокол, динамит, летопись, Godot, пиксель-арт, Android, Google TV, инди-игра, локальная игра, Wi-Fi">
   <meta name="author" content="Жичкин Михаил">
   <meta name="theme-color" content="#120e1f">
   <meta name="color-scheme" content="dark">
@@ -15,7 +15,7 @@
   <meta property="og:locale" content="ru_RU">
   <meta property="og:site_name" content="Стрельцы против Рептилоидов">
   <meta property="og:title" content="Стрельцы против Рептилоидов — пошаговые бои 5 на 5">
-  <meta property="og:description" content="Новая история «Гром-колокол»: 5 на 5, разрушаемый грунт, 16 оружий, 8 арен, боссы с двумя фазами и славянская 8-битная музыка. Скоро в Google Play.">
+  <meta property="og:description" content="Новая история «Гром-колокол»: 5 на 5, разрушаемый грунт, 17 оружий с динамитом, «Летопись» после каждой миссии, локальная игра и Wi-Fi. Скоро в Google Play.">
   <meta property="og:url" content="https://zhi4a.github.io/streltsy-vs-reptiloids/">
   <meta property="og:image" content="https://zhi4a.github.io/streltsy-vs-reptiloids/assets/img/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -23,7 +23,7 @@
   <meta property="og:image:alt" content="Стрельцы против Рептилоидов — обложка игры">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Стрельцы против Рептилоидов — пошаговые бои 5 на 5">
-  <meta name="twitter:description" content="5 на 5, разрушаемый грунт, 16 оружий, 8 арен и сюжет «Гром-колокол». Скоро в Google Play.">
+  <meta name="twitter:description" content="5 на 5, разрушаемый грунт, 17 оружий, «Летопись» и сюжет «Гром-колокол». Скоро в Google Play.">
   <meta name="twitter:image" content="https://zhi4a.github.io/streltsy-vs-reptiloids/assets/img/og-image.png">
 
   <link rel="icon" href="favicon.ico" sizes="any">
@@ -34,7 +34,7 @@
   <link rel="preload" href="assets/fonts/Handjet.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="preload" href="assets/fonts/Manrope.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="preload" href="assets/img/bg_zastava.webp" as="image" type="image/webp">
-  <link rel="stylesheet" href="assets/css/style.css?v=2">
+  <link rel="stylesheet" href="assets/css/style.css?v=3">
   <script>document.documentElement.classList.replace("no-js", "js");</script>
 
   <script type="application/ld+json">
@@ -43,13 +43,13 @@
     "@type": "VideoGame",
     "name": "Стрельцы против Рептилоидов",
     "alternateName": "Streltsy vs Reptiloids",
-    "description": "Пошаговые бои 5 на 5: сюжет «Гром-колокол», разрушаемый грунт, 16 оружий, 8 арен, две кампании по 8 миссий, боссы с двумя фазами, локальная игра и игра по Wi-Fi, версия для Google TV.",
+    "description": "Пошаговые бои 5 на 5: сюжет «Гром-колокол», разрушаемый грунт, 17 оружий с динамитом, «Летопись» после каждой миссии, 8 арен, две кампании по 8 миссий, боссы с двумя фазами, локальная игра и игра по Wi-Fi, версия для Google TV.",
     "genre": ["Тактическая игра", "Пошаговая стратегия"],
     "gamePlatform": ["Android", "Google TV", "Android TV", "iOS"],
     "operatingSystem": "Android 7.0+",
     "applicationCategory": "Game",
     "inLanguage": "ru",
-    "softwareVersion": "0.8.1",
+    "softwareVersion": "0.9.0",
     "playMode": ["SinglePlayer", "MultiPlayer"],
     "numberOfPlayers": { "@type": "QuantitativeValue", "minValue": 1, "maxValue": 2 },
     "author": { "@type": "Person", "name": "Жичкин Михаил", "url": "https://github.com/Zhi4a" },
@@ -101,7 +101,7 @@
             <span>Рептилоидов</span>
           </h1>
           <p class="hero-lead">
-            Новая история «Гром-колокол»: над Светлояром вспыхивает звезда, в Гиблой топи садится звёздная ладья рептилоидов, а Гром-колокол похищает Кудесник Мракобес. <strong>Бои 5 на 5, разрушаемый грунт и 16 оружий</strong> — тактика со стрельцами, ящерами и славянской 8-битной музыкой.
+            Новая история «Гром-колокол»: над Светлояром вспыхивает звезда, в Гиблой топи садится звёздная ладья рептилоидов, а Гром-колокол похищает Кудесник Мракобес. <strong>Бои 5 на 5, разрушаемый грунт и 17 оружий</strong> — тактика со стрельцами, ящерами, «Летописью» после каждой миссии и новой музыкой: свирель, хардбас и фонк.
           </p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#screenshots">Смотреть скриншоты</a>
@@ -121,12 +121,12 @@
               </span>
               <span class="store-text"><small>Скоро в</small><strong>App Store</strong></span>
             </a>
-            <span class="store-note" data-store-note>Версия <span data-version>0.8.1</span> · релиз готовится</span>
+            <span class="store-note" data-store-note>Версия <span data-version>0.9.0</span> · релиз готовится</span>
           </div>
 
           <dl class="hero-stats">
             <div><dd>5×5</dd><dt>формат боя</dt></div>
-            <div><dd>16</dd><dt>оружий</dt></div>
+            <div><dd>17</dd><dt>оружий</dt></div>
             <div><dd>8</dd><dt>арен</dt></div>
             <div><dd>16</dd><dt>миссий</dt></div>
           </dl>
@@ -137,11 +137,11 @@
             <img src="assets/img/screens/boss_phase2.webp" width="1600" height="720" alt="">
           </figure>
           <figure class="hero-shot hero-shot-main">
-            <img src="assets/img/screens/plasma_swamp.webp" width="1600" height="720" alt="">
-            <figcaption>Гиблая топь · мини-босс Топотун</figcaption>
+            <img src="assets/img/screens/dynamite_aim.webp" width="1600" height="720" alt="">
+            <figcaption>Застава · прицел динамита</figcaption>
           </figure>
           <span class="hero-chip chip-1">5×5</span>
-          <span class="hero-chip chip-2">16 оружий</span>
+          <span class="hero-chip chip-2">17 оружий</span>
         </div>
       </div>
 
@@ -157,12 +157,13 @@
             <h2 class="section-title">История «Гром-колокол»</h2>
             <p class="lead-big">Над Светлояром вспыхивает звезда, в Гиблой топи садится звёздная ладья рептилоидов во главе с Ящер-ханом Хрумом, а <strong>Гром-колокол</strong> — главную святыню заставы — похищает Кудесник Мракобес, чтобы собрать грозу в Пороховых палатах.</p>
             <p>Воевода Ярина поднимает пятёрку стрельцов — Фому, Ерёму, Пахома, Кузьму и Савву. Ящеры Хрума идут по их следу, но в шестой миссии обе стороны узнают правду и объединяются против настоящего врага.</p>
-            <p>Это самостоятельная история: чтобы понять сюжет, не нужно играть в прошлые части. Две кампании по восемь миссий, восемь больших арен с открытыми краями, мини-боссы и финальная битва с Мракобесом. Оружие открывается по ходу сюжета, а сюжетные панели анимированы прямо в игре.</p>
+            <p>Это самостоятельная история: чтобы понять сюжет, не нужно играть в прошлые части. Две кампании по восемь миссий, восемь больших арен с открытыми краями, мини-боссы и финальная битва с Мракобесом. Оружие открывается по ходу сюжета, сюжетные панели анимированы прямо в игре, а после каждой победы в «Летопись» добавляется новая глава сказаний.</p>
 
             <ul class="fact-list">
               <li><strong>2 кампании</strong><span>по 8 миссий: за стрельцов воеводы Ярины и за рептилоидов Ящер-хана Хрума</span></li>
               <li><strong>8 арен</strong><span>Застава, Подземелья, Лесная тропа, Калинов мост, Гиблая топь, Звёздная ладья, Кудесный тракт, Пороховые палаты</span></li>
               <li><strong>Боссы</strong><span>мини-боссы Топотун и Молотобой в 5-й миссии и Кудесник Мракобес — 260 HP, две фазы, гром-пушка</span></li>
+              <li><strong>Летопись</strong><span>по 8 глав сказаний у каждой кампании; новая глава открывается после победы в очередной миссии</span></li>
             </ul>
           </div>
 
@@ -232,7 +233,7 @@
         <header class="section-head reveal">
           <p class="kicker">Особенности</p>
           <h2>Почему в это весело играть</h2>
-          <p class="section-lead">Пошаговые бои 5 на 5 — и много своих деталей: от конечных зарядов и разрушаемых припасов до отдельной версии для Google TV.</p>
+          <p class="section-lead">Пошаговые бои 5 на 5 — и много своих деталей: от динамита с фитилём и личного запаса особого оружия до «Летописи» и отдельной версии для Google TV.</p>
         </header>
 
         <div class="bento">
@@ -271,17 +272,42 @@
             <div class="feature-icon" aria-hidden="true">
               <img src="assets/img/weapons/cannon.png" width="32" height="32" alt="" style="image-rendering:pixelated">
             </div>
-            <h3>16 оружий</h3>
-            <p>13 общих стволов и 3 особых по моделям бойцов. У каждого — свои заряды, радиус и характер.</p>
+            <h3>17 оружий</h3>
+            <p>14 обычных стволов и 3 особых по моделям бойцов. Динамит с фитилём 5 секунд, бурав, самонаводка — у каждого оружия свой характер.</p>
             <div class="weapon-mini" aria-hidden="true">
               <img src="assets/img/weapons/cannon.png" width="32" height="32" loading="lazy" alt="">
               <img src="assets/img/weapons/shotgun.png" width="32" height="32" loading="lazy" alt="">
+              <img src="assets/img/weapons/grenade.png" width="32" height="32" loading="lazy" alt="">
+              <img src="assets/img/weapons/dynamite.png" width="32" height="32" loading="lazy" alt="">
               <img src="assets/img/weapons/mortar.png" width="32" height="32" loading="lazy" alt="">
               <img src="assets/img/weapons/grom.png" width="32" height="32" loading="lazy" alt="">
               <img src="assets/img/weapons/homing.png" width="32" height="32" loading="lazy" alt="">
               <img src="assets/img/weapons/teleport.png" width="32" height="32" loading="lazy" alt="">
-              <img src="assets/img/weapons/drill.png" width="32" height="32" loading="lazy" alt="">
             </div>
+          </article>
+
+          <article class="feature feature--dynamite reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <img src="assets/img/weapons/dynamite.png" width="32" height="32" alt="" style="image-rendering:pixelated">
+            </div>
+            <h3>Динамит</h3>
+            <p>Новый ствол: 2 заряда, урон 75, радиус 74 и фитиль 5 секунд. Летит по дуге, отскакивает и пролетает сквозь бойцов; взрыв задевает всех — успей отбежать.</p>
+          </article>
+
+          <article class="feature feature--chronicle reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg class="px-icon" viewBox="0 0 16 16"><path fill="currentColor" d="M4 1h9v2h-1v10h1v2H4v-2h1V3H4V1zm2 4v1h5V5H6zm0 2v1h5V7H6zm0 2v1h3V9H6z"/><rect class="pi-hole" x="10" y="11" width="3" height="1"/></svg>
+            </div>
+            <h3>Летопись</h3>
+            <p>После каждой победы в миссии открывается новая глава сказания — 8 глав у стрельцов и 8 у рептилоидов. Читать их можно в разделе «Сюжет → Летопись».</p>
+          </article>
+
+          <article class="feature feature--flight reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg class="px-icon" viewBox="0 0 16 16"><path fill="currentColor" d="M7 2l2 2-2.5 4L9 12l-2 2-4.5-6z"/><path fill="currentColor" d="M12 2l2 2-2.5 4L14 12l-2 2-4.5-6z"/></svg>
+            </div>
+            <h3>Беги, пока горит фитиль</h3>
+            <p>Сразу после выстрела, броска или установки можно двигаться и прыгать, пока летит снаряд или тикает фитиль динамита. В HUD видно «В ПОЛЁТЕ» или «ФИТИЛЬ N с».</p>
           </article>
 
           <article class="feature feature--arenas reveal">
@@ -317,7 +343,7 @@
               <svg class="px-icon" viewBox="0 0 16 16"><rect fill="currentColor" x="7" y="0" width="2" height="3"/><path fill="currentColor" d="M3 3h10v2h1v6h-1v2H3v-2H2V5h1V3z"/><rect class="pi-hole" x="5" y="6" width="2" height="2"/><rect class="pi-hole" x="9" y="6" width="2" height="2"/><rect class="pi-hole" x="6" y="9" width="4" height="1"/><rect fill="currentColor" x="1" y="6" width="1" height="3"/><rect fill="currentColor" x="14" y="6" width="1" height="3"/><rect fill="currentColor" x="4" y="13" width="3" height="1"/><rect fill="currentColor" x="9" y="13" width="3" height="1"/></svg>
             </div>
             <h3>ИИ трёх сложностей</h3>
-            <p>Лёгкий, обычный, сложный. ИИ планирует ход целиком, ищет укрытия, обходит провалы и бьёт навесом.</p>
+            <p>Лёгкий, обычный, сложный. ИИ планирует ход целиком, подходит ближе перед выстрелом, отходит в укрытие, обходит провалы и бьёт навесом.</p>
           </article>
 
           <article class="feature feature--net reveal">
@@ -341,15 +367,15 @@
               <svg class="px-icon" viewBox="0 0 16 16"><path fill="currentColor" d="M8 2l7 3-7 3-7-3 7-3z"/><rect fill="currentColor" x="4" y="6" width="2" height="4"/><rect fill="currentColor" x="10" y="6" width="2" height="4"/><rect fill="currentColor" x="4" y="10" width="8" height="2"/><rect fill="currentColor" x="13" y="5" width="1" height="5"/><rect fill="currentColor" x="12" y="10" width="3" height="2"/></svg>
             </div>
             <h3>Обучение 3+2</h3>
-            <p>«Стрелецкий двор»: три стрельца против двух чучел, 7 шагов с подсказками. Можно пройти или пропустить прямо в бою.</p>
+            <p>«Стрелецкий двор»: три стрельца против двух чучел, 8 шагов с подсказками, включая бросок динамита. Можно пройти или пропустить прямо в бою.</p>
           </article>
 
           <article class="feature feature--audio reveal">
             <div class="feature-icon" aria-hidden="true">
               <svg class="px-icon" viewBox="0 0 16 16"><rect fill="currentColor" x="5" y="2" width="2" height="9"/><rect fill="currentColor" x="10" y="1" width="2" height="9"/><rect fill="currentColor" x="5" y="2" width="7" height="2"/><rect fill="currentColor" x="4" y="10" width="3" height="3"/><rect fill="currentColor" x="3" y="11" width="1" height="2"/><rect fill="currentColor" x="9" y="9" width="3" height="3"/><rect fill="currentColor" x="8" y="10" width="1" height="2"/></svg>
             </div>
-            <h3>Пиксель-арт и музыка</h3>
-            <p>Рисованные спрайты, 5 кадров анимации бойцов, славянская 8-битная музыка и отдельные треки для катсцен. Звук и музыка отключаются независимо.</p>
+            <h3>Свирель, хардбас и фонк</h3>
+            <p>Музыка переписана полностью: живая свирель и флейта ведут мелодию, боевые треки — энергичный хардбас с 808-басом, ковбеллом и фонк-элементами. Звук и музыка отключаются независимо.</p>
           </article>
         </div>
       </div>
@@ -360,8 +386,8 @@
       <div class="container">
         <header class="section-head reveal">
           <p class="kicker">Арсенал</p>
-          <h2>16 оружий — два арсенала</h2>
-          <p class="section-lead">13 общих стволов и 3 особых, которые зависят от модели бойца. Заряды конечные: бесконечны только бердыш и хвост-коса.</p>
+          <h2>17 оружий — два арсенала</h2>
+          <p class="section-lead">14 обычных стволов и 3 особых по моделям бойцов. Заряды конечные: бесконечны только бердыш и хвост-коса. Особое оружие занимает одну ячейку «★ Особое» и имеет личный запас у каждого бойца.</p>
         </header>
 
         <div class="faction-switch reveal" role="group" aria-label="Выбор стороны">
@@ -406,8 +432,8 @@
               </div>
               <span class="weapon-ammo" title="Зарядов за бой">4 зар.</span>
             </div>
-            <p class="weapon-desc">Навесной разрыв с большим радиусом; у рептилоидов вдобавок разлетаются 3 осколка.</p>
-            <p class="weapon-stats">Урон 50 · радиус 56 · +3 осколка у ящеров</p>
+            <p class="weapon-desc">Летит дальше, отскакивает и взрывается по таймеру 2,5 с. Внутри ещё три осколка по 15 урона; ветер сильно сносит.</p>
+            <p class="weapon-stats">Урон 50 · радиус 62 / 54 · 3 осколка · 2,5 с</p>
           </article>
 
           <article class="weapon">
@@ -445,8 +471,21 @@
               </div>
               <span class="weapon-ammo" title="Зарядов за бой">3 зар.</span>
             </div>
-            <p class="weapon-desc">Закладывается в выбранной точке и срабатывает, когда рядом оказывается враг.</p>
-            <p class="weapon-stats">Урон 55 · радиус 64</p>
+            <p class="weapon-desc">Закладывается в выбранной точке и срабатывает, когда рядом оказывается враг. В прицеле видны радиусы поражения и срабатывания.</p>
+            <p class="weapon-stats">Урон 55 · радиус 64 · 3 хода</p>
+          </article>
+
+          <article class="weapon">
+            <div class="weapon-head">
+              <img class="weapon-icon" src="assets/img/weapons/dynamite.png" width="32" height="32" loading="lazy" alt="">
+              <div class="weapon-title">
+                <h3><span class="name-streltsy">Динамит-батюшка</span><span class="name-reptiloid">Звёздная шашка</span></h3>
+                <span class="weapon-tag">Общее · фитиль 5 с</span>
+              </div>
+              <span class="weapon-ammo" title="Зарядов за бой">2 зар.</span>
+            </div>
+            <p class="weapon-desc">Летит по дуге, отскакивает, пролетает сквозь бойцов и взрывается через 5 секунд. Пока горит фитиль, можно бежать и прыгать; взрыв задевает всех, включая своих.</p>
+            <p class="weapon-stats">Урон 75 · радиус 74 · фитиль 5 с</p>
           </article>
 
           <article class="weapon">
@@ -472,7 +511,7 @@
               <span class="weapon-ammo" title="Зарядов за бой">6 зар.</span>
             </div>
             <p class="weapon-desc">Навесной выстрел с большим радиусом: достаёт врага за высоким укрытием.</p>
-            <p class="weapon-stats">Урон 55 · радиус 60</p>
+            <p class="weapon-stats">Урон 55 · радиус 60 · навес</p>
           </article>
 
           <article class="weapon">
@@ -485,7 +524,7 @@
               <span class="weapon-ammo" title="Зарядов за бой">5 зар.</span>
             </div>
             <p class="weapon-desc">До двух отскоков от грунта и стен — ядро можно закатить за угол.</p>
-            <p class="weapon-stats">Урон 49 · радиус 48 · до 2 отскоков</p>
+            <p class="weapon-stats">Урон 40 · радиус 40 · до 2 отскоков</p>
           </article>
 
           <article class="weapon">
@@ -523,8 +562,8 @@
               </div>
               <span class="weapon-ammo" title="Зарядов за бой">3 зар.</span>
             </div>
-            <p class="weapon-desc">Полсекунды летит прямо, затем доворачивает к ближайшему врагу.</p>
-            <p class="weapon-stats">Урон 32 · доворот через 0,5 с</p>
+            <p class="weapon-desc">Сначала летит прямо — от 0,25 до 1,75 с в зависимости от силы прицела, — затем доворачивает к ближайшему врагу до 4,5 с.</p>
+            <p class="weapon-stats">Урон 32 · прямо 0,25–1,75 с · доворот 3,4 рад/с</p>
           </article>
 
           <article class="weapon">
@@ -536,8 +575,8 @@
               </div>
               <span class="weapon-ammo" title="Зарядов за бой">2 зар.</span>
             </div>
-            <p class="weapon-desc">Прожигает до шести тайлов грунта насквозь. Особо твёрдые породы (HARD) не берёт.</p>
-            <p class="weapon-stats">Урон 38 · до 6 тайлов грунта насквозь</p>
+            <p class="weapon-desc">Прожигает до 14 тайлов грунта насквозь и оставляет проход шириной 3 тайла, через который боец проходит в обе стороны. Особо твёрдые породы (HARD) не берёт.</p>
+            <p class="weapon-stats">Урон 38 · до 14 тайлов насквозь · проход 3 тайла</p>
           </article>
 
           <article class="weapon weapon--special">
@@ -549,7 +588,7 @@
               </div>
               <span class="weapon-ammo" title="Зарядов за бой">2 зар.</span>
             </div>
-            <p class="weapon-desc">Цепная молния бьёт по второму врагу рядом. Особое оружие для моделей 0 и 3.</p>
+            <p class="weapon-desc">Цепная молния бьёт по второму врагу рядом. Особое оружие моделей 0 и 3: у каждого бойца личный запас 2 заряда, фиолетовые ларцы пополняют его до 5.</p>
             <p class="weapon-stats">Урон 60 · радиус 64 · молния 24</p>
           </article>
 
@@ -562,7 +601,7 @@
               </div>
               <span class="weapon-ammo" title="Зарядов за бой">2 зар.</span>
             </div>
-            <p class="weapon-desc">Настильный выстрел на полкарты. Особое оружие для моделей 1 и 4.</p>
+            <p class="weapon-desc">Настильный выстрел на полкарты. Особое оружие моделей 1 и 4: личный запас 2 заряда, фиолетовые ларцы пополняют его до 5.</p>
             <p class="weapon-stats">Урон 50 · настильный выстрел на полкарты</p>
           </article>
 
@@ -575,7 +614,7 @@
               </div>
               <span class="weapon-ammo" title="Зарядов за бой">2 зар.</span>
             </div>
-            <p class="weapon-desc">Три снаряда веером в одном залпе. Особое оружие для модели 2.</p>
+            <p class="weapon-desc">Три снаряда веером в одном залпе. Особое оружие модели 2: личный запас 2 заряда, фиолетовые ларцы пополняют его до 5.</p>
             <p class="weapon-stats">3 снаряда веером × 28 урона</p>
           </article>
         </div>
@@ -588,7 +627,7 @@
         <header class="section-head reveal">
           <p class="kicker">Скриншоты</p>
           <h2>Кадры из игры</h2>
-          <p class="section-lead">Все скриншоты сделаны в версии 0.8.1 — на ПК, реальном телефоне и телевизоре с Google TV. Нажми на кадр, чтобы открыть его крупнее.</p>
+          <p class="section-lead">Все скриншоты сделаны в версии 0.9.0 — на ПК, реальном телефоне и телевизоре с Google TV. Нажми на кадр, чтобы открыть его крупнее.</p>
         </header>
 
         <div class="filter-row reveal" role="group" aria-label="Фильтр скриншотов">
@@ -600,99 +639,120 @@
         </div>
 
         <div class="shots-grid" id="shots-grid">
-          <figure class="shot shot--featured shot--wide" data-cat="battle" data-caption="Гиблая топь: «Гром-ядро» накрывает мини-босса Топотуна">
-            <button class="shot-btn" type="button" aria-label="Открыть скриншот: Гиблая топь, «Гром-ядро» накрывает мини-босса Топотуна">
-              <img src="assets/img/screens/plasma_swamp.webp" width="1600" height="720" alt="Бой на арене Гиблая топь: взрыв «Гром-ядра» рядом с мини-боссом Топотуном">
+          <figure class="shot shot--featured shot--wide" data-cat="battle" data-caption="Застава: прицел динамита — радиус взрыва и фитиль 5,0 с">
+            <button class="shot-btn" type="button" aria-label="Открыть скриншот: застава: прицел динамита — радиус взрыва и фитиль 5,0 с">
+              <img src="assets/img/screens/dynamite_aim.webp" width="1600" height="720" alt="Бой на Заставе: стрелец целится динамитом, показаны радиус взрыва и фитиль 5,0 с">
+              <span class="shot-meta"><span class="shot-cat">Бой</span><span class="shot-title">Застава: прицел динамита — радиус взрыва и фитиль 5,0 с</span></span>
+            </button>
+          </figure>
+
+          <figure class="shot shot--wide" data-cat="battle" data-caption="Гиблая топь: «Гром-ядро» накрывает мини-босса Топотуна">
+            <button class="shot-btn" type="button" aria-label="Открыть скриншот: гиблая топь: «Гром-ядро» накрывает мини-босса Топотуна">
+              <img src="assets/img/screens/plasma_swamp.webp" width="1600" height="720" loading="lazy" alt="Бой на Гиблой топи: взрыв «Гром-ядра» рядом с мини-боссом Топотуном">
               <span class="shot-meta"><span class="shot-cat">Бой</span><span class="shot-title">Гиблая топь: «Гром-ядро» накрывает мини-босса Топотуна</span></span>
             </button>
           </figure>
 
           <figure class="shot shot--wide" data-cat="battle" data-caption="Кудесный тракт: прицел через полкарты на закате">
-            <button class="shot-btn" type="button" aria-label="Открыть скриншот: Кудесный тракт, прицел через полкарты на закате">
+            <button class="shot-btn" type="button" aria-label="Открыть скриншот: кудесный тракт: прицел через полкарты на закате">
               <img src="assets/img/screens/trakt_aim.webp" width="1600" height="720" loading="lazy" alt="Арена Кудесный тракт на закате: пунктир прицела тянется через полкарты">
               <span class="shot-meta"><span class="shot-cat">Бой</span><span class="shot-title">Кудесный тракт: прицел через полкарты на закате</span></span>
             </button>
           </figure>
 
-          <figure class="shot shot--wide" data-cat="battle" data-caption="Застава: 5 на 5, окно отхода после выстрела">
-            <button class="shot-btn" type="button" aria-label="Открыть скриншот: Застава, 5 на 5, окно отхода после выстрела">
-              <img src="assets/img/screens/zastava_after.webp" width="1600" height="720" loading="lazy" alt="Бой 5 на 5 на Заставе: после взрыва открылось окно «ОТХОД!»">
-              <span class="shot-meta"><span class="shot-cat">Бой</span><span class="shot-title">Застава: 5 на 5, окно отхода после выстрела</span></span>
-            </button>
-          </figure>
-
           <figure class="shot shot--wide" data-cat="battle" data-caption="Калинов мост: залп по настилу над рекой">
-            <button class="shot-btn" type="button" aria-label="Открыть скриншот: Калинов мост, залп по настилу над рекой">
+            <button class="shot-btn" type="button" aria-label="Открыть скриншот: калинов мост: залп по настилу над рекой">
               <img src="assets/img/screens/bridge.webp" width="1600" height="720" loading="lazy" alt="Калинов мост на закате: взрыв на мосту, бойцы по обе стороны">
               <span class="shot-meta"><span class="shot-cat">Бой</span><span class="shot-title">Калинов мост: залп по настилу над рекой</span></span>
             </button>
           </figure>
 
           <figure class="shot shot--wide" data-cat="battle" data-caption="Звёздная ладья: арена среди золотых кристаллов">
-            <button class="shot-btn" type="button" aria-label="Открыть скриншот: Звёздная ладья, арена среди золотых кристаллов">
+            <button class="shot-btn" type="button" aria-label="Открыть скриншот: звёздная ладья: арена среди золотых кристаллов">
               <img src="assets/img/screens/lair.webp" width="1600" height="720" loading="lazy" alt="Арена Звёздная ладья: тёмные своды, платформы и золотые кристаллы">
               <span class="shot-meta"><span class="shot-cat">Бой</span><span class="shot-title">Звёздная ладья: арена среди золотых кристаллов</span></span>
             </button>
           </figure>
 
           <figure class="shot shot--wide" data-cat="battle" data-caption="Пороховые палаты: Кудесник Мракобес, вторая фаза">
-            <button class="shot-btn" type="button" aria-label="Открыть скриншот: Пороховые палаты, Кудесник Мракобес, вторая фаза">
-              <img src="assets/img/screens/boss_phase2.webp" width="1600" height="720" loading="lazy" alt="Финальный босс Кудесник Мракобес во второй фазе: 129 из 260 HP">
+            <button class="shot-btn" type="button" aria-label="Открыть скриншот: пороховые палаты: Кудесник Мракобес, вторая фаза">
+              <img src="assets/img/screens/boss_phase2.webp" width="1600" height="720" loading="lazy" alt="Финальный босс Кудесник Мракобес во второй фазе со своим запасом здоровья">
               <span class="shot-meta"><span class="shot-cat">Бой</span><span class="shot-title">Пороховые палаты: Кудесник Мракобес, вторая фаза</span></span>
             </button>
           </figure>
 
+          <figure class="shot shot--wide" data-cat="story" data-caption="Летопись: главы сказаний открываются после побед в миссиях">
+            <button class="shot-btn" type="button" aria-label="Открыть скриншот: летопись: главы сказаний открываются после побед в миссиях">
+              <img src="assets/img/screens/chronicle.webp" width="1600" height="720" loading="lazy" alt="Экран «Летопись»: список глав кампании и текст первой открытой главы «Небесный металл»">
+              <span class="shot-meta"><span class="shot-cat">Сюжет</span><span class="shot-title">Летопись: главы сказаний открываются после побед в миссиях</span></span>
+            </button>
+          </figure>
+
           <figure class="shot" data-cat="battle" data-caption="Лесная тропа: разрыв среди сосен">
-            <button class="shot-btn" type="button" aria-label="Открыть скриншот: Лесная тропа, разрыв среди сосен">
+            <button class="shot-btn" type="button" aria-label="Открыть скриншот: лесная тропа: разрыв среди сосен">
               <img src="assets/img/screens/forest.webp" width="1280" height="720" loading="lazy" alt="Лесная тропа: взрыв ядра среди сосен и разрушенного грунта">
               <span class="shot-meta"><span class="shot-cat">Бой</span><span class="shot-title">Лесная тропа: разрыв среди сосен</span></span>
             </button>
           </figure>
 
-          <figure class="shot" data-cat="ui" data-caption="Арсенал: 16 оружий, заряды, характеристики и описание">
-            <button class="shot-btn" type="button" aria-label="Открыть скриншот: Арсенал, 16 оружий, заряды, характеристики и описание">
-              <img src="assets/img/screens/arsenal.webp" width="1280" height="720" loading="lazy" alt="Экран арсенала: сетка из 16 оружий с иконками, зарядами и характеристиками">
-              <span class="shot-meta"><span class="shot-cat">Интерфейс</span><span class="shot-title">Арсенал: 16 оружий, заряды, характеристики и описание</span></span>
+          <figure class="shot" data-cat="ui" data-caption="Арсенал: 14 обычных орудий и ячейка «★ Особое» с личным запасом">
+            <button class="shot-btn" type="button" aria-label="Открыть скриншот: арсенал: 14 обычных орудий и ячейка «★ Особое» с личным запасом">
+              <img src="assets/img/screens/arsenal.webp" width="1280" height="720" loading="lazy" alt="Экран арсенала: 14 обычных орудий и широкая ячейка «★ Особое» с личным запасом">
+              <span class="shot-meta"><span class="shot-cat">Интерфейс</span><span class="shot-title">Арсенал: 14 обычных орудий и ячейка «★ Особое» с личным запасом</span></span>
             </button>
           </figure>
 
           <figure class="shot" data-cat="ui" data-caption="Локальный бой: противник, сложность, сторона и карта">
-            <button class="shot-btn" type="button" aria-label="Открыть скриншот: Локальный бой, выбор противника, сложности, стороны и карты">
+            <button class="shot-btn" type="button" aria-label="Открыть скриншот: локальный бой: противник, сложность, сторона и карта">
               <img src="assets/img/screens/local_setup.webp" width="1280" height="720" loading="lazy" alt="Экран настройки локального боя: ИИ или второй игрок, сложность, сторона и выбор из 8 карт">
               <span class="shot-meta"><span class="shot-cat">Интерфейс</span><span class="shot-title">Локальный бой: противник, сложность, сторона и карта</span></span>
             </button>
           </figure>
 
-          <figure class="shot" data-cat="ui" data-caption="Главное меню">
-            <button class="shot-btn" type="button" aria-label="Открыть скриншот: Главное меню">
-              <img src="assets/img/screens/menu.webp" width="1280" height="720" loading="lazy" alt="Главное меню игры: Сюжет, Обучение, Локальный бой, Сеть (Wi-Fi), Магазин, Об игре, Выход">
-              <span class="shot-meta"><span class="shot-cat">Интерфейс</span><span class="shot-title">Главное меню</span></span>
+          <figure class="shot" data-cat="ui" data-caption="Обучение: шаг 1 из 8 и объявление хода «ХОД СТРЕЛЬЦОВ»">
+            <button class="shot-btn" type="button" aria-label="Открыть скриншот: обучение: шаг 1 из 8 и объявление хода «ХОД СТРЕЛЬЦОВ»">
+              <img src="assets/img/screens/tutorial.webp" width="1280" height="720" loading="lazy" alt="Обучение на Стрелецком дворе: подсказка шага 1 из 8 и плашка «ХОД СТРЕЛЬЦОВ» с именем бойца">
+              <span class="shot-meta"><span class="shot-cat">Интерфейс</span><span class="shot-title">Обучение: шаг 1 из 8 и объявление хода «ХОД СТРЕЛЬЦОВ»</span></span>
             </button>
           </figure>
 
-          <figure class="shot" data-cat="story" data-caption="Брифинг миссии «Гром над Светлояром»">
-            <button class="shot-btn" type="button" aria-label="Открыть скриншот: Брифинг миссии «Гром над Светлояром»">
-              <img src="assets/img/screens/brief.webp" width="1280" height="720" loading="lazy" alt="Брифинг первой миссии «Гром над Светлояром»: сюжетная панель, текст и стартовое оружие">
-              <span class="shot-meta"><span class="shot-cat">Сюжет</span><span class="shot-title">Брифинг миссии «Гром над Светлояром»</span></span>
+          <figure class="shot" data-cat="ui" data-caption="Выбор кампании: прогресс и «Летопись»">
+            <button class="shot-btn" type="button" aria-label="Открыть скриншот: выбор кампании: прогресс и «Летопись»">
+              <img src="assets/img/screens/story_select.webp" width="1280" height="720" loading="lazy" alt="Экран выбора кампании: карточки «Стрельцы» и «Рептилоиды» с прогрессом и кнопка «Летопись»">
+              <span class="shot-meta"><span class="shot-cat">Интерфейс</span><span class="shot-title">Выбор кампании: прогресс и «Летопись»</span></span>
             </button>
           </figure>
 
           <figure class="shot" data-cat="story" data-caption="Финал сюжета «Гром-колокол»">
-            <button class="shot-btn" type="button" aria-label="Открыть скриншот: Финал сюжета «Гром-колокол»">
+            <button class="shot-btn" type="button" aria-label="Открыть скриншот: финал сюжета «Гром-колокол»">
               <img src="assets/img/screens/finale.webp" width="1280" height="720" loading="lazy" alt="Экран победы с финальной сюжетной панелью: стрельцы и ящеры празднуют возвращение Гром-колокола">
               <span class="shot-meta"><span class="shot-cat">Сюжет</span><span class="shot-title">Финал сюжета «Гром-колокол»</span></span>
             </button>
           </figure>
 
-          <figure class="shot" data-cat="devices" data-caption="Google TV: главное меню под управление пультом">
-            <button class="shot-btn" type="button" aria-label="Открыть скриншот: Google TV, главное меню под управление пультом">
-              <img src="assets/img/screens/tv_menu.webp" width="1920" height="1080" loading="lazy" alt="Снимок с телевизора Google TV: главное меню игры с крупным фокусом на кнопке «Сюжет»">
-              <span class="shot-meta"><span class="shot-cat">Устройства</span><span class="shot-title">Google TV: главное меню под управление пультом</span></span>
+          <figure class="shot" data-cat="devices" data-caption="Google TV: арсенал с ячейкой «★ Особое» под управление пультом">
+            <button class="shot-btn" type="button" aria-label="Открыть скриншот: google TV: арсенал с ячейкой «★ Особое» под управление пультом">
+              <img src="assets/img/screens/tv_arsenal.webp" width="1920" height="1080" loading="lazy" alt="Снимок с телевизора Google TV: экран арсенала с 15 ячейками и подсвеченной карточкой оружия">
+              <span class="shot-meta"><span class="shot-cat">Устройства</span><span class="shot-title">Google TV: арсенал с ячейкой «★ Особое» под управление пультом</span></span>
             </button>
           </figure>
 
-          <figure class="shot shot--featured shot--wide" data-cat="devices" data-caption="Телефон: настройка локального боя (Nothing A142)">
-            <button class="shot-btn" type="button" aria-label="Открыть скриншот: Телефон, настройка локального боя">
+          <figure class="shot" data-cat="devices" data-caption="Google TV: настройка локального боя под управление пультом">
+            <button class="shot-btn" type="button" aria-label="Открыть скриншот: google TV: настройка локального боя под управление пультом">
+              <img src="assets/img/screens/tv_setup.webp" width="1920" height="1080" loading="lazy" alt="Снимок с телевизора Google TV: экран настройки локального боя">
+              <span class="shot-meta"><span class="shot-cat">Устройства</span><span class="shot-title">Google TV: настройка локального боя под управление пультом</span></span>
+            </button>
+          </figure>
+
+          <figure class="shot shot--wide" data-cat="devices" data-caption="Телефон: бой 5 на 5 с новым HUD (Nothing A142)">
+            <button class="shot-btn" type="button" aria-label="Открыть скриншот: телефон: бой 5 на 5 с новым HUD (Nothing A142)">
+              <img src="assets/img/screens/phone_battle.webp" width="2412" height="1084" loading="lazy" alt="Снимок с телефона Nothing A142: бой 5 на 5 на Заставе с новым HUD, таймером хода и кнопками «Арсенал» и «Прыжок»">
+              <span class="shot-meta"><span class="shot-cat">Устройства</span><span class="shot-title">Телефон: бой 5 на 5 с новым HUD (Nothing A142)</span></span>
+            </button>
+          </figure>
+
+          <figure class="shot shot--wide" data-cat="devices" data-caption="Телефон: настройка локального боя (Nothing A142)">
+            <button class="shot-btn" type="button" aria-label="Открыть скриншот: телефон: настройка локального боя (Nothing A142)">
               <img src="assets/img/screens/phone_setup.webp" width="2412" height="1084" loading="lazy" alt="Снимок с телефона Nothing A142: экран настройки локального боя">
               <span class="shot-meta"><span class="shot-cat">Устройства</span><span class="shot-title">Телефон: настройка локального боя (Nothing A142)</span></span>
             </button>
@@ -719,15 +779,17 @@
         <div class="control-panel reveal" id="panel-phone" role="tabpanel" aria-labelledby="tab-phone">
           <ul class="control-list">
             <li><span class="control-keys"><kbd>Левая половина</kbd></span><span class="control-text">Плавающий джойстик движения: коснись в любом месте и тяни влево-вправо.</span></li>
-            <li><span class="control-keys"><kbd>Правая половина</kbd></span><span class="control-text"><strong>Джойстик прицела:</strong> направление — угол, длина — сила. Отпустил — выстрел.</span></li>
-            <li><span class="control-keys"><kbd>Прыжок</kbd></span><span class="control-text">Справа внизу. Прыгать можно сколько угодно, пока боец на земле, в том числе на ходу.</span></li>
-            <li><span class="control-keys"><kbd>Арсенал</kbd></span><span class="control-text">Внизу по центру: 16 оружий, заряды, характеристики и описание. Рядом — зум камеры «−» и «+».</span></li>
+            <li><span class="control-keys"><kbd>Правая половина</kbd></span><span class="control-text"><strong>Джойстик прицела:</strong> направление — угол, длина — сила. Отпустил — выстрел. У гранаты, динамита и мины в прицеле видны точка взрыва, радиус и время фитиля.</span></li>
+            <li><span class="control-keys"><kbd>Арсенал</kbd></span><span class="control-text">Слева внизу: 15 ячеек — 14 обычных орудий и «★ Особое» текущего бойца с личными зарядами. По центру — зум камеры «−» и «+».</span></li>
+            <li><span class="control-keys"><kbd>Прыжок</kbd></span><span class="control-text">Справа внизу, в одной панели с зумом. Прыгать можно сколько угодно, пока боец на земле, в том числе на ходу.</span></li>
+            <li><span class="control-keys"><kbd>Начало хода</kbd></span><span class="control-text">Плашка <strong>«ХОД СТРЕЛЬЦОВ / РЕПТИЛОИДОВ»</strong> с именем бойца и пауза 1,4 с: таймер хода (60 с) в это время стоит, любое действие снимает паузу.</span></li>
+            <li><span class="control-keys"><kbd>После выстрела</kbd></span><span class="control-text">Пока летит снаряд или тикает фитиль динамита (5 с), можно бежать и прыгать — в HUD видно «В ПОЛЁТЕ» или «ФИТИЛЬ N с». После взрыва — окно <strong>«ОТХОД!»</strong> на 1,6 с.</span></li>
             <li><span class="control-keys"><kbd>Верхняя панель</kbd></span><span class="control-text">Потяни, чтобы осмотреть карту. Камера сама вернётся к бойцу через 3 секунды.</span></li>
-            <li><span class="control-keys"><kbd>После выстрела</kbd></span><span class="control-text">Окно <strong>«ОТХОД!»</strong> на 1,6 секунды: можно отойти и прыгнуть, но нельзя стрелять.</span></li>
+            <li><span class="control-keys"><kbd>Ветер</kbd></span><span class="control-text">Меняется раз в 2 хода и сильно сносит снаряды; в HUD видно, через сколько ходов ждать смены.</span></li>
           </ul>
           <figure class="control-figure">
-            <img src="assets/img/screens/phone_setup.webp" width="2412" height="1084" loading="lazy" alt="Экран телефона: настройка локального боя">
-            <figcaption>Реальный экран телефона: настройка локального боя</figcaption>
+            <img src="assets/img/screens/phone_battle.webp" width="2412" height="1084" loading="lazy" alt="Экран телефона: бой 5 на 5 с новым HUD">
+            <figcaption>Реальный экран телефона: бой 5 на 5 с новым HUD</figcaption>
           </figure>
         </div>
 
@@ -735,15 +797,16 @@
           <ul class="control-list">
             <li><span class="control-keys"><kbd>← →</kbd></span><span class="control-text">Идти (удерживай).</span></li>
             <li><span class="control-keys"><kbd>↑</kbd></span><span class="control-text">Прыжок.</span></li>
-            <li><span class="control-keys"><kbd>↓</kbd></span><span class="control-text">Арсенал: фокус сразу на текущем оружии, стрелки ходят по доступным карточкам.</span></li>
+            <li><span class="control-keys"><kbd>↓</kbd></span><span class="control-text">Арсенал: 15 ячеек, включая «★ Особое» текущего бойца; фокус сразу на текущем оружии, стрелки ходят по доступным карточкам.</span></li>
             <li><span class="control-keys"><kbd>ОК</kbd></span><span class="control-text">Войти в прицел: <strong>← →</strong> — угол, <strong>↑ ↓</strong> — сила, ещё раз <strong>ОК</strong> — выстрел.</span></li>
+            <li><span class="control-keys"><kbd>Фитиль 5 с</kbd></span><span class="control-text">Пока летит снаряд или горит фитиль динамита, можно идти и прыгать; взрыв динамита задевает всех вокруг.</span></li>
             <li><span class="control-keys"><kbd>Назад</kbd></span><span class="control-text">Отмена прицела, закрыть арсенал или пауза.</span></li>
             <li><span class="control-keys"><kbd>CH+</kbd><kbd>CH−</kbd></span><span class="control-text">Зум камеры (на клавиатуре — PageUp / PageDown).</span></li>
             <li><span class="control-keys"><kbd>Меню</kbd></span><span class="control-text">Стрелки — навигация, ОК — выбор, «Назад» — вернуться на шаг назад.</span></li>
           </ul>
           <figure class="control-figure">
-            <img src="assets/img/screens/tv_menu.webp" width="1920" height="1080" loading="lazy" alt="Экран Google TV: главное меню с подсвеченной кнопкой">
-            <figcaption>Google TV: фокус на кнопке подсвечен золотом</figcaption>
+            <img src="assets/img/screens/tv_arsenal.webp" width="1920" height="1080" loading="lazy" alt="Экран Google TV: арсенал с ячейкой «★ Особое»">
+            <figcaption>Google TV: арсенал с ячейкой «★ Особое» под управление пультом</figcaption>
           </figure>
         </div>
 
@@ -752,14 +815,15 @@
             <li><span class="control-keys"><kbd>A</kbd><kbd>D</kbd><kbd>← →</kbd></span><span class="control-text">Движение.</span></li>
             <li><span class="control-keys"><kbd>Space</kbd><kbd>↑</kbd></span><span class="control-text">Прыжок.</span></li>
             <li><span class="control-keys"><kbd>1–9</kbd><kbd>0</kbd></span><span class="control-text">Быстрый выбор оружия. <strong>Q / E</strong> — переключение по кругу.</span></li>
-            <li><span class="control-keys"><kbd>Tab</kbd><kbd>↓</kbd></span><span class="control-text">Открыть арсенал.</span></li>
+            <li><span class="control-keys"><kbd>Tab</kbd><kbd>↓</kbd></span><span class="control-text">Открыть арсенал: 14 обычных орудий и «★ Особое» текущего бойца.</span></li>
             <li><span class="control-keys"><kbd>Enter</kbd></span><span class="control-text">Прицел: стрелки — угол и сила, Enter — выстрел, Esc — отмена.</span></li>
             <li><span class="control-keys"><kbd>ЛКМ</kbd></span><span class="control-text">Зажми в правой половине экрана и потяни — прицел и сила, отпустил — выстрел.</span></li>
             <li><span class="control-keys"><kbd>ПКМ</kbd></span><span class="control-text">Потяни, чтобы осмотреть карту. Колесо мыши или <strong>+ / −</strong> — зум.</span></li>
+            <li><span class="control-keys"><kbd>В полёте</kbd></span><span class="control-text">После выстрела можно двигаться и прыгать, пока летит снаряд или горит фитиль динамита.</span></li>
           </ul>
           <figure class="control-figure">
-            <img src="assets/img/screens/arsenal.webp" width="1280" height="720" loading="lazy" alt="Экран арсенала с 16 оружиями">
-            <figcaption>Арсенал открывается клавишей Tab или стрелкой вниз</figcaption>
+            <img src="assets/img/screens/arsenal.webp" width="1280" height="720" loading="lazy" alt="Экран арсенала: 14 обычных орудий и ячейка «★ Особое»">
+            <figcaption>Арсенал: 14 обычных орудий и ячейка «★ Особое»</figcaption>
           </figure>
         </div>
       </div>
@@ -771,7 +835,7 @@
         <header class="section-head reveal">
           <p class="kicker">Статус разработки</p>
           <h2>Где играть и когда ждать релиз</h2>
-          <p class="section-lead">Игра в активной разработке. Текущая версия — 0.8.1: готова основная игра, впереди закрытое тестирование и публикация в магазинах.</p>
+          <p class="section-lead">Игра в активной разработке. Текущая версия — 0.9.0: добавлены динамит, «Летопись», движение в полёте и новая музыка; впереди закрытое тестирование и публикация в магазинах.</p>
         </header>
 
         <div class="platforms reveal">
@@ -835,8 +899,8 @@
         <ol class="timeline reveal">
           <li class="is-done">
             <span class="timeline-step">Этап 1 · готово</span>
-            <h3>Версия 0.8.1</h3>
-            <p>Сюжет «Гром-колокол», бои 5 на 5, 16 оружий, 8 арен, обучение и ТВ-сборка.</p>
+            <h3>Версия 0.9.0</h3>
+            <p>17 оружий с динамитом, «Летопись», движение в полёте, новый HUD, обучение из 8 шагов и новая музыка.</p>
           </li>
           <li class="is-next">
             <span class="timeline-step">Этап 2 · сейчас</span>
@@ -881,7 +945,7 @@
             <img src="assets/img/icon-192.png" width="40" height="40" alt="">
             <span>Стрельцы против Рептилоидов</span>
           </a>
-          <p>Пошаговые бои 5 на 5: сюжет «Гром-колокол», разрушаемый грунт, 16 оружий, локальная игра и игра по Wi-Fi, славянская 8-битная музыка. Игра в разработке, версия <span data-version>0.8.1</span>.</p>
+          <p>Пошаговые бои 5 на 5: сюжет «Гром-колокол», разрушаемый грунт, 17 оружий, «Летопись» после каждой миссии, локальная игра и игра по Wi-Fi, новая музыка — свирель, хардбас и фонк. Игра в разработке, версия <span data-version>0.9.0</span>.</p>
         </div>
         <div class="footer-col">
           <h3>Игра</h3>
@@ -906,7 +970,7 @@
       </div>
       <div class="footer-bottom">
         <p>© <span data-year>2026</span> «Стрельцы против Рептилоидов». Исходный код игры закрыт, материалы страницы защищены.</p>
-        <p class="made">Сделано на Godot 4.8 · версия <span data-version>0.8.1</span></p>
+        <p class="made">Сделано на Godot 4.8 · версия <span data-version>0.9.0</span></p>
       </div>
     </div>
   </footer>
@@ -927,7 +991,7 @@
     </div>
   </div>
 
-  <script src="assets/js/config.js?v=2"></script>
-  <script src="assets/js/main.js?v=2"></script>
+  <script src="assets/js/config.js?v=3"></script>
+  <script src="assets/js/main.js?v=3"></script>
 </body>
 </html>
