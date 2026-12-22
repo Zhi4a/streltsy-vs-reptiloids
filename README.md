@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/img/icon.svg" width="112" height="112" alt="Иконка игры «Стрельцы против Рептилоидов»">
+<img src="assets/img/icon-192.png" width="112" height="112" alt="Логотип игры «Стрельцы против Рептилоидов»">
 
 # Стрельцы против Рептилоидов
 
