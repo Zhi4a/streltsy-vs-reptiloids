@@ -93,7 +93,7 @@
   syncHeader();
 
   var clearSpyAtTop = function () {
-    if (!spySections.length) return;
+    if (!spySections || !spySections.length) return;
     var firstTop = spySections[0].getBoundingClientRect().top + window.scrollY;
     if (window.scrollY < firstTop - 160) {
       navLinks.forEach(function (a) { a.classList.remove("is-active"); });
@@ -125,6 +125,7 @@
     }, { rootMargin: "-42% 0px -52% 0px", threshold: 0 });
     spySections.forEach(function (s) { spy.observe(s); });
   }
+  clearSpyAtTop();
 
   /* --- Звёздное небо в hero: пиксельные звёзды + параллакс --------------------- */
   var starsHost = $(".hero-pixels");
